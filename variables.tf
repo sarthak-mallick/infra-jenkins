@@ -57,3 +57,8 @@ variable "eip_allocation_id" {
   description = "lastic IP allocation ID"
   type        = string
 }
+
+variable "lets_encrypt_email" {
+  description = "Let's Encrypt email"
+  type        = string
+}
