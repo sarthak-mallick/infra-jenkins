@@ -17,7 +17,7 @@ resource "aws_instance" "jenkins_instance" {
   }
 
   tags = {
-    Name = "${var.vpc_name}-jenkins-instance"
+    Name = "jenkins-instance"
     Type = "Jenkins"
   }
 }
