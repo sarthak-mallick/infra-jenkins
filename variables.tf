@@ -62,3 +62,13 @@ variable "lets_encrypt_email" {
   description = "Let's Encrypt email"
   type        = string
 }
+
+variable "ec2_key_name" {
+  description = "AWS EC2 key name"
+  type        = string
+}
+
+variable "ec2_key_file" {
+  description = "AWS EC2 key file"
+  type        = string
+}
