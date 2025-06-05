@@ -8,7 +8,7 @@ resource "aws_instance" "jenkins_instance" {
 
   user_data = base64encode(<<-EOF
     #!/bin/bash
-    sudo certbot --nginx -d ${var.domain_name} --email ${var.lets_encrypt_email} --agree-tos --non-interactive --staging
+    sudo certbot --nginx -d ${var.domain_name} --email ${var.lets_encrypt_email} --agree-tos --non-interactive
   EOF
   )
 
